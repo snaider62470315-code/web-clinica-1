@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONCOSALUD – Especialistas en Oncología | Bolivia</title>
+  <meta name="description" content="ONCOSALUD, los mejores especialistas en oncología de Bolivia. Quimioterapias, cirugías oncológicas, laboratorio patológico, emergencias UTI/UCI y más." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <img src="oncosalud_logo.png" alt="Logo Oncosalud" class="nav-logo" onerror="this.style.display='none'" />
+        <span class="nav-name">ONCOSALUD</span>
+      </div>
+      <div class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#laboratorio">Laboratorio</a>
+        <a href="#contacto" class="nav-cta">Agendar Cita</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#servicios" onclick="closeMobile()">Servicios</a>
+      <a href="#equipo" onclick="closeMobile()">Equipo</a>
+      <a href="#laboratorio" onclick="closeMobile()">Laboratorio</a>
+      <a href="#contacto" onclick="closeMobile()">Agendar Cita</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" style="background-image: url('oncosalud_hero.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Especialistas #1 en Oncología · Bolivia
+      </div>
+      <img src="oncosalud_logo.png" alt="Oncosalud Logo" class="hero-logo" onerror="this.style.display='none'" />
+      <h1 class="hero-title">ONCO<span class="hero-accent">SALUD</span></h1>
+      <p class="hero-sub">Tu salud, nuestra misión. Luchamos juntos contra el cáncer con tecnología de vanguardia y el equipo más especializado de Bolivia.</p>
+      <div class="hero-badges-row">
+        <span class="hbadge">🔬 Lab. Patológico</span>
+        <span class="hbadge">🤍 Cirugías Oncológicas</span>
+        <span class="hbadge">🚨 Emergencias · UTI · UCI</span>
+        <span class="hbadge">🎗️ Quimioterapias</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#servicios" class="btn-primary">Ver Servicios</a>
+        <a href="https://wa.me/59171004412?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Oncosalud" target="_blank" class="btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Hablar con Asesor
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS BANNER -->
+  <section class="stats-banner">
+    <div class="stats-container">
+      <div class="stat-item">
+        <span class="stat-number" data-count="5000">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Pacientes Atendidos</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Especialistas Oncólogos</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">Años de Experiencia</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="24">0</span><span class="stat-plus">/7</span>
+        <span class="stat-label">Atención de Emergencias</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="servicios" id="servicios">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Nuestros Servicios</span>
+        <h2 class="section-title">¿En qué podemos <span class="accent">ayudarte?</span></h2>
+        <p class="section-sub">Selecciona el servicio que necesitas y te conectaremos directamente con nuestro equipo por WhatsApp</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" id="svc1" onclick="contactWhatsApp(1)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#1a6b3a,#25a05a)">
+            <span class="svc-icon">🩺</span>
+          </div>
+          <div class="svc-num">01</div>
+          <h3>Atención Oncológica Especializada</h3>
+          <p>Diagnóstico y tratamiento integral del cáncer con los mejores especialistas de Bolivia.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card" id="svc2" onclick="contactWhatsApp(2)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#1a4b8b,#2563eb)">
+            <span class="svc-icon">⚕️</span>
+          </div>
+          <div class="svc-num">02</div>
+          <h3>Especialidades Médicas</h3>
+          <p>Contamos con especialistas en diversas ramas para una atención médica completa y multidisciplinaria.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card" id="svc3" onclick="contactWhatsApp(3)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#7c3aed,#a855f7)">
+            <span class="svc-icon">🔬</span>
+          </div>
+          <div class="svc-num">03</div>
+          <h3>Laboratorio Clínico</h3>
+          <p>Análisis clínicos de alta precisión con equipos de última generación y resultados rápidos.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card" id="svc4" onclick="contactWhatsApp(4)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#b45309,#f59e0b)">
+            <span class="svc-icon">🧫</span>
+          </div>
+          <div class="svc-num">04</div>
+          <h3>Anatomía Patológica e Inmunohistoquímica</h3>
+          <p>Diagnóstico tisular avanzado con técnicas de inmunohistoquímica de última generación.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card" id="svc5" onclick="contactWhatsApp(5)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#0f766e,#14b8a6)">
+            <span class="svc-icon">🏥</span>
+          </div>
+          <div class="svc-num">05</div>
+          <h3>Consultorio Externo y Servicios Ambulatorios</h3>
+          <p>Atención ambulatoria y consultas externas sin necesidad de hospitalización.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card" id="svc6" onclick="contactWhatsApp(6)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#be185d,#ec4899)">
+            <span class="svc-icon">🛏️</span>
+          </div>
+          <div class="svc-num">06</div>
+          <h3>Hospitalización e Internación</h3>
+          <p>Habitaciones cómodas con monitoreo continuo y atención especializada las 24 horas.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card" id="svc7" onclick="contactWhatsApp(7)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#1e40af,#3b82f6)">
+            <span class="svc-icon">🤍</span>
+          </div>
+          <div class="svc-num">07</div>
+          <h3>Quirófanos y Cirugías Oncológicas</h3>
+          <p>Quirófanos de alta tecnología para cirugías oncológicas complejas con equipos especializados.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card highlight-card" id="svc8" onclick="contactWhatsApp(8)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#166534,#16a34a)">
+            <span class="svc-icon">📅</span>
+          </div>
+          <div class="svc-num">08</div>
+          <h3>Agendar una Cita</h3>
+          <p>Reserva tu cita con nuestros especialistas de forma rápida y sencilla.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+        <div class="service-card highlight-card" id="svc9" onclick="contactWhatsApp(9)">
+          <div class="svc-icon-wrap" style="background: linear-gradient(135deg,#25D366,#128C7E)">
+            <span class="svc-icon">📲</span>
+          </div>
+          <div class="svc-num">09</div>
+          <h3>Hablar con un Asesor</h3>
+          <p>Comunícate directamente con un asesor de Oncosalud para resolver todas tus dudas.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIMIO BANNER -->
+  <section class="quimio-banner">
+    <div class="quimio-img" style="background-image: url('oncosalud_chemo.png');"></div>
+    <div class="quimio-overlay"></div>
+    <div class="quimio-content">
+      <span class="quimio-tag">🎗️ Quimioterapias</span>
+      <h2>Tratamiento con esperanza,<br/><span>precisión y compasión</span></h2>
+      <p>Nuestro equipo de oncólogos aplica los protocolos más avanzados de quimioterapia para brindarte el mejor tratamiento con el mínimo impacto en tu calidad de vida.</p>
+      <a href="https://wa.me/59171004412?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20quimioterapias%20en%20Oncosalud" target="_blank" class="btn-primary">Consultar sobre Quimioterapias</a>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section class="equipo" id="equipo">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Nuestro Equipo</span>
+        <h2 class="section-title">Especialistas <span class="accent">capacitados</span></h2>
+        <p class="section-sub">Contamos con el equipo médico más capacitado y comprometido en la lucha contra el cáncer</p>
+      </div>
+      <div class="team-image-wrap">
+        <img src="oncosalud_team.png" alt="Equipo médico de Oncosalud" class="team-image" />
+        <div class="team-caption">
+          <div class="team-cap-icon">👨‍⚕️</div>
+          <div>
+            <strong>Equipo Multidisciplinario</strong>
+            <span>Oncólogos, cirujanos, radiólogos y más</span>
+          </div>
+        </div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feat-icon">🎓</span>
+          <h4>Alta Formación</h4>
+          <p>Especialistas formados en los mejores centros oncológicos internacionales</p>
+        </div>
+        <div class="feature-card">
+          <span class="feat-icon">🏆</span>
+          <h4>Experiencia Certificada</h4>
+          <p>Más de 10 años de experiencia tratando todo tipo de cáncer con éxito</p>
+        </div>
+        <div class="feature-card">
+          <span class="feat-icon">❤️</span>
+          <h4>Atención Humanizada</h4>
+          <p>Acompañamos a cada paciente y familia con empatía, respeto y dedicación</p>
+        </div>
+        <div class="feature-card">
+          <span class="feat-icon">🔬</span>
+          <h4>Tecnología Avanzada</h4>
+          <p>Equipos de última generación para diagnóstico y tratamiento de precisión</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LABORATORIO -->
+  <section class="laboratorio" id="laboratorio">
+    <div class="section-container lab-layout">
+      <div class="lab-text">
+        <span class="section-tag">Laboratorio Patológico</span>
+        <h2 class="section-title">Diagnóstico de <span class="accent">precisión</span></h2>
+        <p>Nuestro laboratorio cuenta con tecnología de punta para análisis patológicos e inmunohistoquímicos. Resultados rápidos y precisos que guían el mejor tratamiento oncológico.</p>
+        <ul class="lab-list">
+          <li>✅ Biopsias y análisis histopatológicos</li>
+          <li>✅ Inmunohistoquímica avanzada</li>
+          <li>✅ Marcadores tumorales</li>
+          <li>✅ Análisis de sangre completos</li>
+          <li>✅ Citología y patología molecular</li>
+        </ul>
+        <button class="btn-primary" onclick="contactWhatsApp(3)">Consultar Laboratorio</button>
+      </div>
+      <div class="lab-image-wrap">
+        <img src="oncosalud_lab.png" alt="Laboratorio Oncosalud" class="lab-image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCIAS BANNER -->
+  <section class="emergency-banner">
+    <div class="emergency-content">
+      <div class="emg-icon">🚨</div>
+      <div class="emg-text">
+        <h3>Emergencias · UTI · UCI</h3>
+        <p>Atención de emergencias oncológicas las 24 horas, los 7 días de la semana</p>
+      </div>
+      <a href="tel:+59171004412" class="btn-emergency">
+        📞 71 004 412
+      </a>
+    </div>
+  </section>
+
+  <!-- REDES SOCIALES -->
+  <section class="redes" id="contacto">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Encuéntranos</span>
+        <h2 class="section-title">Síguenos en <span class="accent">redes sociales</span></h2>
+      </div>
+      <div class="redes-grid">
+        <a href="https://www.instagram.com/oncosalud.bo" target="_blank" class="red-card instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span>Instagram</span>
+          <small>@oncosalud.bo</small>
+        </a>
+        <a href="https://www.tiktok.com/@oncosalud.bo" target="_blank" class="red-card tiktok">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          <span>TikTok</span>
+          <small>@oncosalud.bo</small>
+        </a>
+        <a href="https://wa.me/59171004412" target="_blank" class="red-card whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>WhatsApp</span>
+          <small>71 004 412</small>
+        </a>
+        <a href="https://walink.co/4612b2" target="_blank" class="red-card walink">
+          <span style="font-size:2rem">🔗</span>
+          <span>Link Directo</span>
+          <small>walink.co/4612b2</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="oncosalud_logo.png" alt="Oncosalud" class="footer-logo" onerror="this.style.display='none'" />
+        <span>ONCOSALUD</span>
+      </div>
+      <p class="footer-tagline">Los mejores especialistas en oncología de Bolivia 🎗️</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/oncosalud.bo" target="_blank">Instagram</a>
+        <a href="https://www.tiktok.com/@oncosalud.bo" target="_blank">TikTok</a>
+        <a href="https://wa.me/59171004412" target="_blank">WhatsApp</a>
+        <a href="tel:+59171004412">📞 71 004 412</a>
+      </div>
+      <p class="footer-copy">© 2026 Oncosalud Bolivia. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/59171004412?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Oncosalud" target="_blank" class="floating-wa" id="floatingWa" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
